@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Surveyform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="form-container">
+    <h1>Surveyform</h1>
+    <form>
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" placeholder="Your name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="Your email" required>
+
+      <p>How did you hear about us?</p>
+      <label for="friend">Friend</label><br>
+      <input type="radio" id="friend" name="source" value="friend">
+      <label for="internet">Internet</label><br>
+      <input type="radio" id="internet" name="source" value="internet">
+
+      <p>What features do you like? (Check all that apply)</p>
+      <label for="design">Design</label><br> 
+      <input type="checkbox" id="design" name="features" value="design">
+      <label for="speed">Speed</label><br>
+      <input type="checkbox" id="speed" name="features" value="speed">
+      
+
+      <label for="feedback">Any feedback?</label>
+      <textarea id="feedback" name="feedback" rows="4" placeholder="Write your feedback here"></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</body>
+</html>
